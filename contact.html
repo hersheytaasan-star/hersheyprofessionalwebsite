@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HersWeb-Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="logoname">HersWeb</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+  <button id="darkModeToggle">🌙</button>
+</header>
+
+<main>
+  <section class="contact-section">
+    <div class="contact-container">
+
+      <div class="contact-form">
+        <h2>Send Me a Message</h2>
+        <form onsubmit="alert('Thank you! Your message has been received.'); return false;">
+          <label>Your Name</label>
+          <input type="text" name="name" required placeholder="Please Enter Your Name">
+
+          <label>Your Email</label>
+          <input type="email" name="email" required placeholder="Please Enter Your Email">
+
+          <label>Your Message</label>
+          <textarea name="message" rows="6" required placeholder="Enter your Message..."></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <h2>Contact Me</h2>
+        <p>You can also reach me through:</p>
+
+        <a href="mailto:hersheyjan.taasan@wvsu.edu.ph" target="_blank">
+          <img src="style/gmail.png" alt="Email Logo" class="contact-icon"> Email Me
+        </a>
+        <a href="https://web.facebook.com/hershey.jan.ortigas.taasan" target="_blank">
+          <img src="style/facebook.png" alt="Facebook Logo" class="contact-icon"> Facebook
+        </a>
+        <a href="https://www.instagram.com/hersheyy_kissess_/" target="_blank">
+          <img src="style/instagram.png" alt="Instagram Logo" class="contact-icon"> Instagram
+        </a>
+        <a href="https://linkedin.com" target="_blank">
+          <img src="style/linkedin.png" alt="LinkedIn Logo" class="contact-icon"> LinkedIn
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Made by Hershey Jan • Web Developer Portfolio</p>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
